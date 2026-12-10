@@ -98,11 +98,12 @@ body {
 
 .cards-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
 }
 
 .card {
+  min-width: 0;
   background-color: #f8f9fa;
   border: 1px solid #e1e5ea;
   border-radius: 8px;
